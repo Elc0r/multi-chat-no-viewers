@@ -3,6 +3,16 @@
 Each `## <version>` section becomes the description of that release, and the plugin's updater shows
 its items before installing (the Spanish ones when OBS is in Spanish, the English ones otherwise).
 
+## 2.4.4
+
+### Español
+
+- **Error corregido:** el emote de GTA VI de Starvios (`:starvios_gtavi:`) salía como texto en el chat. Ahora se ve como imagen, igual que en la web de Starvios.
+
+### English
+
+- **Bug fixed:** Starvios' GTA VI emote (`:starvios_gtavi:`) showed up as text in the chat. It now shows as an image, like on the Starvios website.
+
 ## 2.4.3
 
 ### Español
