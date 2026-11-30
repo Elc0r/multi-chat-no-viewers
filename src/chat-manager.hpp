@@ -118,6 +118,9 @@ public:
 
 	QJsonObject state() const;
 	QJsonArray history() const;
+	// The current poll, pinned message and chat modes of each connected chat (see chat::isChatEvent),
+	// each with its "source".
+	QJsonArray chatEvents() const;
 
 	// Mensaje destacado (el que la fuente "Multichat (destacado)" muestra en grande).
 	// Vacío si no hay ninguno. featuredAt: cuándo se destacó, en ms desde la época.
@@ -156,6 +159,8 @@ signals:
 	// Cambió el destacado; vacío = se quitó.
 	void featuredChanged(const QJsonObject &message);
 	void featuredPausedChanged(bool paused);
+	// A poll, pinned message or chat mode changed (with "remove": true, it ended).
+	void chatEvent(const QJsonObject &event);
 
 private:
 	qint64 now() const;
@@ -169,6 +174,8 @@ private:
 	void publishState();
 	void receive(QJsonObject object);
 	void applyDeletion(QJsonObject deletion);
+	void applyChatEvent(QJsonObject event);
+	void dropChatEvents(const QString &source);
 	void armFeaturedTimer();
 	Source *find(const QString &key, quint64 generation);
 
@@ -185,6 +192,7 @@ private:
 	std::vector<std::unique_ptr<Source>> sources_;
 	std::vector<std::shared_ptr<chat::Connector>> retired_;
 	ChatHistory history_;
+	QHash<QString, QJsonObject> events_; // "<source>|<type>" → the latest chat event
 	chat::FilterRules filters_ = chat::FilterRules::defaults();
 	tts::VoiceSettings voice_;
 	FeaturedState featured_;
