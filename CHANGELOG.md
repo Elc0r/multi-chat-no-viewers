@@ -3,6 +3,16 @@
 Each `## <version>` section becomes the description of that release, and the plugin's updater shows
 its items before installing (the Spanish ones when OBS is in Spanish, the English ones otherwise).
 
+## 2.5.5
+
+### Español
+
+- **Error corregido:** «Buscar actualizaciones» fallaba a veces con un error 403 de GitHub. Ahora, si GitHub rechaza la consulta, el plugin averigua la última versión por otra vía.
+
+### English
+
+- **Bug fixed:** "Check for updates" sometimes failed with a 403 error from GitHub. Now, if GitHub rejects the request, the plugin finds the latest version another way.
+
 ## 2.5.4
 
 ### Español
