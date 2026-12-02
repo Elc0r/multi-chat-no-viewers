@@ -3,6 +3,16 @@
 Each `## <version>` section becomes the description of that release, and the plugin's updater shows
 its items before installing (the Spanish ones when OBS is in Spanish, the English ones otherwise).
 
+## 2.5.3
+
+### Español
+
+- **Nuevo:** casilla «Leer solo donaciones y suscripciones» en la pestaña Voz. La voz ignora el chat normal y lee solo Super Chats, bits, Kicks, donaciones, suscripciones, membresías, regalos de suscripciones y raids.
+
+### English
+
+- **New:** "Read only donations and subscriptions" checkbox in the Voice tab. The voice ignores the normal chat and reads only Super Chats, bits, Kicks, donations, subscriptions, memberships, gifted subs and raids.
+
 ## 2.5.2
 
 ### Español
