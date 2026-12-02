@@ -3,6 +3,18 @@
 Each `## <version>` section becomes the description of that release, and the plugin's updater shows
 its items before installing (the Spanish ones when OBS is in Spanish, the English ones otherwise).
 
+## 2.5.6
+
+### Español
+
+- **Error corregido:** con «Solo leer mensajes del chat destacado» y «Leer solo donaciones y suscripciones» activas a la vez, la voz no leía las donaciones. Ahora las dos se suman: lee los mensajes que destacas y también las donaciones y suscripciones.
+- **Error corregido:** en Ajustes → Voz, las casillas «Leer Twitch», «Leer YouTube»… se veían recortadas.
+
+### English
+
+- **Bug fixed:** with "Only read featured chat messages" and "Read only donations and subscriptions" both on, the voice did not read donations. Now the two add up: it reads the messages you feature and also donations and subscriptions.
+- **Bug fixed:** in Settings → Voice, the "Read Twitch", "Read YouTube"… checkboxes looked cut off.
+
 ## 2.5.5
 
 ### Español
