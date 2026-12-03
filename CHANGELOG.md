@@ -3,6 +3,16 @@
 Each `## <version>` section becomes the description of that release, and the plugin's updater shows
 its items before installing (the Spanish ones when OBS is in Spanish, the English ones otherwise).
 
+## 2.5.9
+
+### Español
+
+- **Mejora:** cuando una suscripción o donación trae comentario, la voz lee solo el comentario («Ana dice: …») y ya no el aviso de la plataforma («subscribed with Prime. They've subscribed for 3 months…»). El aviso se sigue leyendo cuando viene sin comentario.
+
+### English
+
+- **Improved:** when a subscription or donation comes with a comment, the voice reads only the comment ("Ana says: …") and no longer the platform notice ("subscribed with Prime. They've subscribed for 3 months…"). The notice is still read when it comes without a comment.
+
 ## 2.5.8
 
 ### Español
