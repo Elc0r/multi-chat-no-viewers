@@ -3,6 +3,16 @@
 Each `## <version>` section becomes the description of that release, and the plugin's updater shows
 its items before installing (the Spanish ones when OBS is in Spanish, the English ones otherwise).
 
+## 2.5.8
+
+### Español
+
+- **Mejora:** en el dock, los GIF del chat de Twitch ahora se ven grandes y animados, en vez de una miniatura quieta.
+
+### English
+
+- **Improved:** in the dock, Twitch chat GIFs now show large and animated, instead of a small still image.
+
 ## 2.5.7
 
 ### Español
