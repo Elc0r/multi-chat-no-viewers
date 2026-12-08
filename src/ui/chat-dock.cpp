@@ -525,7 +525,7 @@ void ChatDock::updateState(const QJsonObject &state)
 	const QPixmap liveDot = tintedPixmap(QStringLiteral("live"), alert, 10, dpr);
 
 	// Estado general, con el total de espectadores de todas las plataformas.
-	const int viewers = state.value("viewers").toInt(-1);
+	const int viewers = -1;
 	const bool streaming = state.value("streaming").toBool();
 	bool showViewers = viewers >= 0;
 	if (streaming) {
@@ -591,7 +591,7 @@ void ChatDock::updateState(const QJsonObject &state)
 			});
 			chipByKey_.insert(key, chip);
 		}
-		const int chipViewers = s.value("viewers").toInt(-1);
+		const int chipViewers = -1;
 		const bool chipLive = s.value("live").toInt() == 1;
 		chipPart(chip, "icon")->setPixmap(ui::statusIcon(platform, status, 16, dpr).pixmap(QSize(16, 16), dpr));
 		chipPart(chip, "name")->setText(s.value("channel").toString());
